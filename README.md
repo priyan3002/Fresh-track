@@ -63,4 +63,4 @@ schema.sql    Database tables
 
 ## Author
 
-[Your Name], [Your Course]
+[Priyaranjan S], [Advanced Java]
